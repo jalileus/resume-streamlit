@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+plotly
+scipy
+openai
+python-dotenv
+sentence-transformers
+faiss-cpu
+pydeck
+kagglehub
